@@ -20,7 +20,6 @@ aqui mostro alguns dos meu projetos e minhas habilidades
 ## Habilidades Técnicas
 
 - excel:avançado
-- Cloude agents : automação
 - criação de Dashboard
 
 
