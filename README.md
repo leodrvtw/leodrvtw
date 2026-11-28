@@ -28,7 +28,7 @@
 ## Projetos
 
 - **projeto invest** (https://github.com/leodrvtw/Projetc_INVEST)
----**PROJETO_Imposto_Easy** (https://github.com/leodrvtw/imposto-easy)
+- **PROJETO_Imposto_Easy** (https://github.com/leodrvtw/imposto-easy)
 
 ## Idiomas
 
