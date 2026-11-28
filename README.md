@@ -1,8 +1,9 @@
 ### OI 👋
 
--meu nome é **leonardo** sou estudante da Uniaselvi , DIO
+-meu nome é **leonardo** sou estudante da UNIASELVI & DIO
 
--estou me desenvolvendo na analise de dados
+-estou me desenvolvendo na analise de dados & Contabilidade.
+aqui mostro alguns dos meu projetos e minhas habilidades 
 
 ### endereço de contato 
 
