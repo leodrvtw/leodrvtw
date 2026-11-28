@@ -13,7 +13,7 @@ aqui mostro alguns dos meu projetos e minhas habilidades
 ### 📖 Educação
 
 ### cursando ciências contabeis (2/8) (Uniasselvi)
-### cursos de tecnologia e IA (16 cursos concluído) DIO 
+
 
 ---
 
