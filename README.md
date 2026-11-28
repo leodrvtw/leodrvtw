@@ -40,5 +40,5 @@ aqui mostro alguns dos meu projetos e minhas habilidades
 
 ## Contato
 
-- **LinkedIn:** [[linkedin.com/leonardo-oliveira-lima](https://www.linkedin.com/in/leonardo-oliveira-lima/)](https://www.linkedin.com/in/leonardo-oliveira-lima-222ba72b1)
+- **LinkedIn:** (https://www.linkedin.com/in/leonardo-oliveira-lima/)](https://www.linkedin.com/in/leonardo-oliveira-lima-222ba72b1)
   
